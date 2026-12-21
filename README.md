@@ -14,6 +14,12 @@ npm run dev        # http://localhost:5173
 npm run build      # 輸出至 dist/（base: './'，可直接放在任意子路徑）
 ```
 
+## 線上展示（GitHub Pages）
+
+https://yy19-1836.github.io/toward-erp-prototype/
+
+推送到 `main` 時，`.github/workflows/deploy-pages.yml` 會自動建置並部署。第一次使用前，要先到 repository 的 **Settings → Pages → Build and deployment → Source** 選擇 **GitHub Actions**。
+
 ## 技術棧
 
 | 類別 | 使用 |
