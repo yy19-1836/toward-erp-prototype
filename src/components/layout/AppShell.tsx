@@ -36,9 +36,6 @@ function TopBar() {
         <p className="text-[14px] font-semibold tracking-wide">ERP 單據管理作業・原型</p>
         <p className="text-[10px] text-white/60">Master-Detail Document Center · 採用拓緯品牌色</p>
       </div>
-      <span className="hidden rounded border border-toward-cyan/60 bg-toward-cyan/15 px-2 py-0.5 text-[11px] text-toward-cyan sm:inline">
-        提案 Demo · 為拓緯科技設計 · 非官方系統 · 範例資料
-      </span>
       <div className="ml-auto flex items-center gap-3">
         <label className="flex items-center gap-1.5 text-[12px]">
           <UserRound className="size-4 text-toward-cyan" />
